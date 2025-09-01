@@ -1,0 +1,2 @@
+Näkymien tuottaminen Express-Handlebars-kirjatolla
+Jotta palvelin osaa tuottaa Express-Handlebars-näkymät palvelin on alusettava käyttämään oikeita kirjastoja. Seuraavassa koodikatkelmassa on tyypilliset palvelimen asetukset. Esimerkissä sovellus on kirjoitettu tiedostoon app.js.
